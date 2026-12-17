@@ -176,6 +176,8 @@ export const programKerja = [
       "Melaksanakan UKT Tingkat II angkatan 132 di di cabang Lubuklinggau.",
       "Menghadiri undangan pelaksanaan tasyakuran pengesahan angkatan 146/132 di cabang Ogan Ilir.",
       "Pengda Sumsel hadir langsung untuk mendukung atlet IKS PI Kera Sakti pada kegiatan POPDA Sumatera Selatan Tahun 2026 cabor Pencak Silat di Palembang.",
+      "Pengda Sumsel laksanakan Musyawarah Daerah (MUSDA) IKS PI Kera Sakti Tahun 2026 di Indralaya, Ogan Ilir.",
+      "Ketua Pengda Sumsel melantik Pengurus Cabang Penukal Abab Lematang Ilir (PALI) di Indralaya, Ogan Ilir.",
     ],
   },
 ];

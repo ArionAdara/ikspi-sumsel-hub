@@ -158,6 +158,8 @@ import postingan149 from "@/assets/kegiatan/postingan-149.png";
 import postingan150 from "@/assets/kegiatan/postingan-150.png";
 import postingan151 from "@/assets/kegiatan/postingan-151.png";
 import postingan152 from "@/assets/kegiatan/postingan-152.png";
+import postingan159Asset from "@/assets/kegiatan/postingan-159.png.asset.json";
+import postingan158Asset from "@/assets/kegiatan/postingan-158.png.asset.json";
 import postingan157Asset from "@/assets/kegiatan/postingan-157.png.asset.json";
 import postingan156Asset from "@/assets/kegiatan/postingan-156.png.asset.json";
 import postingan155Asset from "@/assets/kegiatan/postingan-155.png.asset.json";
@@ -169,6 +171,8 @@ const assetHost = "https://ikspi-sumsel-hub.lovable.app";
 
 // Ordered from highest number (top) to lowest (bottom)
 const allKegiatan = [
+  { src: new URL(postingan159Asset.url, assetHost).toString(), alt: "Ketua Pengda Sumsel Melantik Pengurus Cabang Penukal Abab Lematang Ilir (PALI) Periode 2026–2031 Di Indralaya, Ogan Ilir" },
+  { src: new URL(postingan158Asset.url, assetHost).toString(), alt: "Musyawarah Daerah (MUSDA) IKS PI Kera Sakti Sumatera Selatan Tahun 2026 Di Indralaya, Ogan Ilir, Menetapkan Muslimin Kembali Sebagai Ketua Pengurus Daerah Secara Aklamasi" },
   { src: new URL(postingan157Asset.url, assetHost).toString(), alt: "Pengda IKS PI Kera Sakti Sumsel Hadir Berikan Dukungan Langsung Kepada Atlet Di POPDA Sumatera Selatan 2026 Cabang Olahraga Pencak Silat" },
   { src: new URL(postingan156Asset.url, assetHost).toString(), alt: "Ketua Pengurus Daerah Sumatera Selatan Hadiri Undangan Tasyakuran Selamatan Pengesahan Warga Angkatan 146/132 Cabang Ogan Ilir Tahun 2026" },
   { src: new URL(postingan155Asset.url, assetHost).toString(), alt: "Pengurus Daerah IKS PI Kera Sakti Sumatera Selatan Tahun 2026 Gelar Ujian Kenaikan Tingkat II Di Lubuklinggau, Perkuat Kualitas Dan Soliditas Organisasi" },
